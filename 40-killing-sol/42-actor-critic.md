@@ -30,17 +30,6 @@ backgroundImage: url('../style/bg-imt.svg')
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Basic approach - Incorporate Neural Networks
-
-#### Incorporate Intuition as Deep Learning based Estimation
-
-![](./deep-decision-arch1.svg)
-
-- Cut exploration branches based on a heuristic value function
-
----
-<!-- --------------------------------------------------------------- -->
-
 ## Monte Carlo Tree Search: The Idea
 
 <br />
@@ -50,7 +39,7 @@ backgroundImage: url('../style/bg-imt.svg')
 - **Plan by sampling** many simulated games from the current state
 - Build a **partial tree**: nodes are states, edges are actions
 - Focus simulations on the most promising branches
-- Requires a **simulator**; choose an action from the root statistics
+- Requires a **simulator** (potentially incomplete model)
 
 ---
 <!-- --------------------------------------------------------------- -->
@@ -59,7 +48,7 @@ backgroundImage: url('../style/bg-imt.svg')
 
 <br />
 
-![width:850](./mcts-cycle.svg)
+![width:1050](./mcts-cycle.svg)
 
 <br />
 
@@ -75,70 +64,34 @@ backgroundImage: url('../style/bg-imt.svg')
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Selection: UCT
+## Basic approach - Incorporate Neural Networks
 
 <br />
 
-### Upper Confidence bounds applied to Trees
+#### Incorporate Intuition as Deep Learning based Estimation
 
-$$\mathit{UCT}(s,a)=\frac{Q(s,a)}{N(s,a)}+c\sqrt{\frac{\ln N(s)}{N(s,a)}}$$
-
-<br />
-
-- $N(s,a)$: number of visits to action $a$ from state $s$
-- $Q(s,a)$: accumulated value of action $a$
-- **Exploitation:** average value $Q/N$
-- **Exploration:** bonus for rarely visited actions
-- Unvisited action $\rightarrow$ infinite priority
-- $c$ controls the exploration budget
+![](./deep-decision-arch1.svg)
 
 <br />
+<br />
 
-> MCTS grows an asymmetric tree: promising branches are explored deeper.
+- Cut exploration branches based on a heuristic value function
+
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## MCTS + Neural Networks
+## The "Killing Architecture" - Actor-Critic Learning
 
 <br />
-
-- Vanilla MCTS relies on **random rollouts**: noisy and expensive
-- AlphaZero replaces them with a **policy prior** and a **value network**
-
-<br />
-
-$$a^*=\arg\max_a\left(Q(s,a)+c\,P(s,a)\frac{\sqrt{N(s)}}{1+N(s,a)}\right)$$
-
-<br />
-
-- $P(s,a)$: prior from the policy network $p_\theta(a|s)$
-- $v_\theta(s)$: value estimate used at a leaf
-- Visit counts become a policy target; the game outcome becomes a value target
-
-<br />
-
-> The network guides the search; the search improves the network.
-
----
-<!-- --------------------------------------------------------------- -->
-
-## The "Killing Architecture" - AlphaZero
 
 #### Use both policy and value estimation.
 
+
 ![](./deep-decision-arch2.svg)
 
-1. Iterative process: (Play phase // Analysis phase)
+<br />
+
+1. Iterative process as for classical DRL
 2. Suppose a model of the system (game)
-
----
-<!-- --------------------------------------------------------------- -->
-
-## Deep Reinforcement Learning
-
-#### Both policy and value estimation, but in Reinforcement Learning approach 
-
-![](./deep-learning-arch.svg)
-
-Classical _Actor-Critic architecture_ (see [PPO](https://en.wikipedia.org/wiki/Proximal_policy_optimization) algorithm for example).
+> (see [PPO](https://en.wikipedia.org/wiki/Proximal_policy_optimization) algorithm for example).
