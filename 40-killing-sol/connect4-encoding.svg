@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340">
+  <defs>
+    <style>
+      .label { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 19px; fill: #0c2340; }
+      .small { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #4a4a4a; }
+      .cell { fill: #ffffff; stroke: #0c2340; stroke-width: 1.5; }
+      .own { fill: #00b9e0; stroke: #0c2340; stroke-width: 1.5; }
+      .opp { fill: #f2a900; stroke: #0c2340; stroke-width: 1.5; }
+      .frame { fill: #eef9fc; stroke: #00b9e0; stroke-width: 2; }
+      .arrow { stroke: #0c2340; stroke-width: 3; fill: none; marker-end: url(#arrow2); }
+    </style>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0c2340"/>
+    </marker>
+  </defs>
+
+  <text class="label" x="480" y="32" text-anchor="middle">Connect4: two binary channels from the player's perspective</text>
+
+  <!-- grid 1 -->
+  <rect class="frame" x="48" y="68" width="260" height="230" rx="14"/>
+  <text class="label" x="178" y="96" text-anchor="middle">Own pieces (X)</text>
+  <g>
+    <!-- 7 cols x 6 rows, cell 30 -->
+    <g>
+      <rect class="cell" x="62" y="112" width="30" height="30"/><rect class="cell" x="92" y="112" width="30" height="30"/>
+      <rect class="cell" x="122" y="112" width="30" height="30"/><rect class="cell" x="152" y="112" width="30" height="30"/>
+      <rect class="cell" x="182" y="112" width="30" height="30"/><rect class="cell" x="212" y="112" width="30" height="30"/>
+      <rect class="cell" x="242" y="112" width="30" height="30"/>
+      <rect class="cell" x="62" y="142" width="30" height="30"/><rect class="own" x="92" y="142" width="30" height="30"/>
+      <rect class="cell" x="122" y="142" width="30" height="30"/><rect class="cell" x="152" y="142" width="30" height="30"/>
+      <rect class="cell" x="182" y="142" width="30" height="30"/><rect class="cell" x="212" y="142" width="30" height="30"/>
+      <rect class="cell" x="242" y="142" width="30" height="30"/>
+      <rect class="cell" x="62" y="172" width="30" height="30"/><rect class="own" x="92" y="172" width="30" height="30"/>
+      <rect class="cell" x="122" y="172" width="30" height="30"/><rect class="own" x="152" y="172" width="30" height="30"/>
+      <rect class="cell" x="182" y="172" width="30" height="30"/><rect class="cell" x="212" y="172" width="30" height="30"/>
+      <rect class="cell" x="242" y="172" width="30" height="30"/>
+      <rect class="cell" x="62" y="202" width="30" height="30"/><rect class="cell" x="92" y="202" width="30" height="30"/>
+      <rect class="cell" x="122" y="202" width="30" height="30"/><rect class="own" x="152" y="202" width="30" height="30"/>
+      <rect class="cell" x="182" y="202" width="30" height="30"/><rect class="cell" x="212" y="202" width="30" height="30"/>
+      <rect class="cell" x="242" y="202" width="30" height="30"/>
+      <rect class="cell" x="62" y="232" width="30" height="30"/><rect class="cell" x="92" y="232" width="30" height="30"/>
+      <rect class="cell" x="122" y="232" width="30" height="30"/><rect class="cell" x="152" y="232" width="30" height="30"/>
+      <rect class="cell" x="182" y="232" width="30" height="30"/><rect class="own" x="212" y="232" width="30" height="30"/>
+      <rect class="cell" x="242" y="232" width="30" height="30"/>
+      <rect class="cell" x="62" y="262" width="30" height="30"/><rect class="cell" x="92" y="262" width="30" height="30"/>
+      <rect class="cell" x="122" y="262" width="30" height="30"/><rect class="cell" x="152" y="262" width="30" height="30"/>
+      <rect class="cell" x="182" y="262" width="30" height="30"/><rect class="cell" x="212" y="262" width="30" height="30"/>
+      <rect class="cell" x="242" y="262" width="30" height="30"/>
+    </g>
+  </g>
+
+  <!-- grid 2 -->
+  <rect class="frame" x="368" y="68" width="260" height="230" rx="14"/>
+  <text class="label" x="498" y="96" text-anchor="middle">Opponent pieces (O)</text>
+  <g transform="translate(320,0)">
+    <rect class="cell" x="62" y="112" width="30" height="30"/><rect class="cell" x="92" y="112" width="30" height="30"/>
+    <rect class="cell" x="122" y="112" width="30" height="30"/><rect class="cell" x="152" y="112" width="30" height="30"/>
+    <rect class="cell" x="182" y="112" width="30" height="30"/><rect class="cell" x="212" y="112" width="30" height="30"/>
+    <rect class="cell" x="242" y="112" width="30" height="30"/>
+    <rect class="cell" x="62" y="142" width="30" height="30"/><rect class="cell" x="92" y="142" width="30" height="30"/>
+    <rect class="cell" x="122" y="142" width="30" height="30"/><rect class="cell" x="152" y="142" width="30" height="30"/>
+    <rect class="cell" x="182" y="142" width="30" height="30"/><rect class="cell" x="212" y="142" width="30" height="30"/>
+    <rect class="cell" x="242" y="142" width="30" height="30"/>
+    <rect class="cell" x="62" y="172" width="30" height="30"/><rect class="cell" x="92" y="172" width="30" height="30"/>
+    <rect class="opp" x="122" y="172" width="30" height="30"/><rect class="cell" x="152" y="172" width="30" height="30"/>
+    <rect class="cell" x="182" y="172" width="30" height="30"/><rect class="cell" x="212" y="172" width="30" height="30"/>
+    <rect class="cell" x="242" y="172" width="30" height="30"/>
+    <rect class="cell" x="62" y="202" width="30" height="30"/><rect class="cell" x="92" y="202" width="30" height="30"/>
+    <rect class="cell" x="122" y="202" width="30" height="30"/><rect class="cell" x="152" y="202" width="30" height="30"/>
+    <rect class="opp" x="182" y="202" width="30" height="30"/><rect class="cell" x="212" y="202" width="30" height="30"/>
+    <rect class="cell" x="242" y="202" width="30" height="30"/>
+    <rect class="cell" x="62" y="232" width="30" height="30"/><rect class="cell" x="92" y="232" width="30" height="30"/>
+    <rect class="cell" x="122" y="232" width="30" height="30"/><rect class="cell" x="152" y="232" width="30" height="30"/>
+    <rect class="cell" x="182" y="232" width="30" height="30"/><rect class="cell" x="212" y="232" width="30" height="30"/>
+    <rect class="cell" x="242" y="232" width="30" height="30"/>
+    <rect class="cell" x="62" y="262" width="30" height="30"/><rect class="cell" x="92" y="262" width="30" height="30"/>
+    <rect class="cell" x="122" y="262" width="30" height="30"/><rect class="cell" x="152" y="262" width="30" height="30"/>
+    <rect class="cell" x="182" y="262" width="30" height="30"/><rect class="cell" x="212" y="262" width="30" height="30"/>
+    <rect class="cell" x="242" y="262" width="30" height="30"/>
+  </g>
+
+  <line class="arrow" x1="640" y1="182" x2="705" y2="182"/>
+  <rect x="715" y="112" width="220" height="140" rx="16" fill="#eef9fc" stroke="#00b9e0" stroke-width="2"/>
+  <text class="label" x="825" y="145" text-anchor="middle">Flatten</text>
+  <text class="small" x="825" y="175" text-anchor="middle">2 × 7 × 6</text>
+  <text class="small" x="825" y="202" text-anchor="middle">= 84 binary inputs</text>
+  <text class="small" x="825" y="228" text-anchor="middle">to the Q-network</text>
+</svg>

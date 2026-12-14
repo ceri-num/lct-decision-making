@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+  <defs>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L14,7 L0,14 z" fill="#0c2340"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L14,7 L0,14 z" fill="#f2a900"/>
+    </marker>
+    <style>
+      .edge { stroke: #0c2340; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .sel { stroke: #f2a900; stroke-width: 5; fill: none; marker-end: url(#arrowOrange); }
+      .exp { stroke: #00b9e0; stroke-width: 5; fill: none; marker-end: url(#arrow); }
+      .rollout { stroke: #f2a900; stroke-width: 3; stroke-dasharray: 9 8; fill: none; marker-end: url(#arrowOrange); }
+      .node { stroke-width: 3; }
+      .text { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0c2340; text-anchor: middle; }
+      .small { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0c2340; }
+      .legend { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0c2340; }
+    </style>
+  </defs>
+  <line class="sel" x1="419.0" y1="65.9" x2="247.4" y2="142.7"/>
+  <line class="edge" x1="450.0" y1="86.0" x2="450.0" y2="125.0"/>
+  <line class="edge" x1="481.0" y1="65.9" x2="652.6" y2="142.7"/>
+  <line class="sel" x1="199.1" y1="176.5" x2="140.9" y2="236.5"/>
+  <line class="edge" x1="240.9" y1="176.5" x2="299.1" y2="236.5"/>
+  <line class="edge" x1="439.1" y1="183.0" x2="420.9" y2="230.0"/>
+  <line class="edge" x1="465.1" y1="180.9" x2="494.9" y2="232.1"/>
+  <line class="edge" x1="680.0" y1="185.0" x2="680.0" y2="228.0"/>
+  <line class="exp" x1="120.0" y1="288.0" x2="120.0" y2="335.0"/>
+  <line class="rollout" x1="146" y1="382" x2="275" y2="382"/>
+  <rect x="285" y="358" width="135" height="48" rx="14" fill="#f7f7f7" stroke="#9aa7b4" stroke-width="2" stroke-dasharray="6 5"/>
+  <text class="text" x="352" y="388">terminal +1</text>
+  <circle class="node" cx="450" cy="52" r="34" fill="#fff4d6" stroke="#f2a900"/>
+  <text class="text" x="450" y="49">s₀</text>
+  <text class="text" x="450" y="67">N=100</text>
+  <circle class="node" cx="220" cy="155" r="30" fill="#ffe2b8" stroke="#f2a900"/>
+  <text class="text" x="220" y="152">a₁</text>
+  <text class="text" x="220" y="170">N=60</text>
+  <circle class="node" cx="450" cy="155" r="30" fill="#e8f8fc" stroke="#00b9e0"/>
+  <text class="text" x="450" y="152">a₂</text>
+  <text class="text" x="450" y="170">N=30</text>
+  <circle class="node" cx="680" cy="155" r="30" fill="#e8f8fc" stroke="#00b9e0"/>
+  <text class="text" x="680" y="152">a₃</text>
+  <text class="text" x="680" y="170">N=10</text>
+  <circle class="node" cx="120" cy="258" r="30" fill="#ffe2b8" stroke="#f2a900"/>
+  <text class="text" x="120" y="255">s₁</text>
+  <text class="text" x="120" y="273">N=40</text>
+  <circle class="node" cx="320" cy="258" r="30" fill="#e8f8fc" stroke="#00b9e0"/>
+  <text class="text" x="320" y="255">s₂</text>
+  <text class="text" x="320" y="273">N=20</text>
+  <circle class="node" cx="410" cy="258" r="30" fill="#e8f8fc" stroke="#00b9e0"/>
+  <text class="text" x="410" y="255">s₃</text>
+  <text class="text" x="410" y="273">N=18</text>
+  <circle class="node" cx="510" cy="258" r="30" fill="#e8f8fc" stroke="#00b9e0"/>
+  <text class="text" x="510" y="255">s₄</text>
+  <text class="text" x="510" y="273">N=12</text>
+  <circle class="node" cx="680" cy="258" r="30" fill="#e8f8fc" stroke="#00b9e0"/>
+  <text class="text" x="680" y="255">s₅</text>
+  <text class="text" x="680" y="273">N=10</text>
+  <circle class="node" cx="120" cy="360" r="25" fill="#00b9e0" stroke="#007f9b"/>
+  <text class="text" x="120" y="357">new</text>
+  <text class="text" x="120" y="375">N=1</text>
+  <line x1="80" y1="414" x2="125" y2="414" class="sel"/>
+  <text class="legend" x="135" y="419">selection</text>
+  <circle cx="285" cy="414" r="10" fill="#00b9e0" stroke="#007f9b" stroke-width="3"/>
+  <text class="legend" x="302" y="419">expansion</text>
+  <line x1="450" y1="414" x2="500" y2="414" class="rollout"/>
+  <text class="legend" x="510" y="419">simulation</text>
+  <text class="legend" x="665" y="419">N = visit count</text>
+</svg>

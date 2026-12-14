@@ -1257,12 +1257,12 @@
      sodipodi:role="line"
      x="202.58502"
      y="57.797363"
-     id="tspan7601">            échec </tspan><tspan
+     id="tspan7601">            check </tspan><tspan
      style="font-size:9.60000038px;line-height:1.25;font-family:sans-serif"
      sodipodi:role="line"
      x="202.58502"
      y="69.797363"
-     id="tspan3488">            et mat</tspan></text>
+     id="tspan3488">            and mate</tspan></text>
 
 <path
    d="m 45.149527,39.27517 c 0,-4.24217 -3.43767,-7.68 -7.67956,-7.68 -4.24286,0 -7.67986,3.43783 -7.67986,7.68 0,4.24175 3.437,7.67968 7.67986,7.67968 4.24189,0 7.67956,-3.43793 7.67956,-7.67968 z"
@@ -1710,7 +1710,7 @@
      sodipodi:role="line"
      id="tspan7609"
      x="1.1350693"
-     y="-56.676979">Noir</tspan></text>
+     y="-56.676979">Black</tspan></text>
 
 <text
    xml:space="preserve"
@@ -1723,7 +1723,7 @@
      sodipodi:role="line"
      id="tspan7609-6-2"
      x="53.074463"
-     y="-56.676979">Blanc</tspan></text>
+     y="-56.676979">White</tspan></text>
 
 <text
    xml:space="preserve"
@@ -1736,7 +1736,7 @@
      sodipodi:role="line"
      id="tspan7609-5"
      x="120.32423"
-     y="-56.676979">Noir</tspan></text>
+     y="-56.676979">Black</tspan></text>
 
 <g
    id="g7076"

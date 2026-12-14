@@ -790,13 +790,13 @@
 </g><g
          id="g398"
          transform="scale(10)"><text
-   transform="matrix(1,0,0,-1,151.307,111.504)"
+   transform="matrix(1,0,0,-1,146.0,111.504)"
    style="font-style:oblique;font-variant:normal;font-weight:bold;font-size:3.20000005px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans-BoldOblique;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
    id="text408"><tspan
      x="0 2.1856 3.7151999 5.8751998"
      y="0"
      sodipodi:role="line"
-     id="tspan400">État</tspan><tspan
+     id="tspan400">State</tspan><tspan
      x="0.27500001 2.6494563 4.5470562 6.0766563 7.1840219 9.3824215"
      y="11.6805"
      sodipodi:role="line"
@@ -804,11 +804,11 @@
      x="0 2.2432563 3.8208563 6.0192561 8.3202219 10.480222 12.771422 13.878788 14.976388 16.073988 17.603588"
      y="23.0098"
      sodipodi:role="line"
-     id="tspan404">Probabilité</tspan><tspan
+     id="tspan404">Trans.</tspan><tspan
      x="0 2.2911999 4.4608002 5.5743999 7.1040001 8.6815996 10.8416 13.129766 15.033766 16.131365 17.660965 18.768332 20.966732"
      y="27.0098"
      sodipodi:role="line"
-     id="tspan406">de transition</tspan></text>
+     id="tspan406">prob.</tspan></text>
 
 </g><path
          d="m 1404.14,981.559 h 57.1875 v 57.1914 H 1404.14 Z"
@@ -889,13 +889,13 @@
 </g><g
          id="g452"
          transform="scale(10)"><text
-   transform="matrix(1,0,0,-1,151.259,78.1934)"
+   transform="matrix(1,0,0,-1,146.0,78.1934)"
    style="font-style:oblique;font-variant:normal;font-weight:bold;font-size:3.20000005px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans-BoldOblique;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
    id="text456"><tspan
      x="0 2.3487999 4.5472002 6.8256001"
      y="0"
      sodipodi:role="line"
-     id="tspan454">Coût</tspan></text>
+     id="tspan454">Cost</tspan></text>
 
 </g><g
          id="g458"
@@ -911,13 +911,13 @@
 </g><g
          id="g464"
          transform="scale(10)"><text
-   transform="matrix(1,0,0,-1,151.307,69.5668)"
+   transform="matrix(1,0,0,-1,146.0,69.5668)"
    style="font-style:oblique;font-variant:normal;font-weight:bold;font-size:3.20000005px;font-family:'DejaVu Sans';-inkscape-font-specification:DejaVuSans-BoldOblique;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
    id="text468"><tspan
      x="0 2.3073595 4.4769592 6.3745594 8.5729589 11.907359 14.208325 16.377926 18.656324 20.560326"
      y="0"
      sodipodi:role="line"
-     id="tspan466">Récompense</tspan></text>
+     id="tspan466">Gain</tspan></text>
 
 </g><path
          d="m 1738.98,650.16 h -417.34 v 570.15"

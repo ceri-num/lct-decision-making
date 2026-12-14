@@ -907,7 +907,7 @@
          id="tspan26860"
          style="font-size:9.87778px;fill:#0000ff;stroke-width:0.264583"
          x="120.68289"
-         y="3.4532142">(4 Couches)</tspan></text>
+         y="3.4532142">(4 Layers)</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:9.87778px;line-height:1.25;font-family:Cabin;-inkscape-font-specification:Cabin;fill:#0000ff;stroke-width:0.264583"
@@ -918,7 +918,7 @@
          id="tspan26860-9"
          style="font-size:9.87778px;fill:#0000ff;stroke-width:0.264583"
          x="15.426698"
-         y="142.44841">(Entrée - 6 variables)</tspan></text>
+         y="142.44841">(Input - 6 vars)</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:9.87778px;line-height:1.25;font-family:Cabin;-inkscape-font-specification:Cabin;fill:#0000ff;stroke-width:0.264583"
@@ -929,7 +929,7 @@
          id="tspan26860-9-2"
          style="font-size:9.87778px;fill:#0000ff;stroke-width:0.264583"
          x="168.55617"
-         y="140.84528">(Sortie - 3 variables)</tspan></text>
+         y="140.84528">(Output - 3 vars)</tspan></text>
     <path
        style="fill:none;stroke:#b44b4b;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
        d="m 83.263361,22.121402 6.645227,-9.87982 29.604332,-4.2844408"

@@ -19,22 +19,33 @@ Guillaume Lozenguez
 ---
 ## Discussion ChatGPT (GPT-4)
 
-_moi:_ Est-ce que tu es capable de jouer au Go ?
+_me:_ Are you able to play Go?
 
-_ChatGPT :_ Oui, je peux expliquer les règles du Go, discuter des stratégies et répondre à des questions sur le jeu. Cependant, je ne peux pas jouer au Go en temps réel comme un joueur humain ou un logiciel dédié. Si vous avez des questions sur le jeu ou si vous souhaitez en savoir plus, n’hésitez pas à demander !
+_ChatGPT:_ Yes, I can explain the rules of Go, discuss strategies, and answer questions about the game. However, I cannot play Go in real time like a human player or a dedicated program. If you have questions about the game or want to learn more, feel free to ask!
 
 --- 
 
 
 ## Discussion ChatGPT (GPT-4)
 
-_moi:_ non j'explore ta connaissance de tes propres limites
+<br />
+<br />
+<br />
 
-_ChatGPT:_ Je comprends mieux ! En effet, j'ai certaines limites. [...] je ne peux pas jouer de manière interactive ou réaliser des simulations de jeux [...].
+_me:_ no, I am exploring your knowledge of your own limits
 
-_moi:_ Du coup, est-ce que tu es capable de jouer au Go ?
+_ChatGPT:_ I understand better now! Indeed, I have certain limits. [...] I cannot play interactively or run game simulations [...].
 
-_ChatGPT:_ Non, [...]
+_me:_ So, are you able to play Go?
+
+_ChatGPT:_ No, [...]
+
+<br />
+<br />
+
+Today IAs add: **Reasoning (Chain of Thought)** and **modular AI Tools**
+
+Example in chess game - Julien Song _VS_ Claud  : [On YouTube (French)](https://www.youtube.com/watch?v=hxExkqkL0C0)
 
 ---
 

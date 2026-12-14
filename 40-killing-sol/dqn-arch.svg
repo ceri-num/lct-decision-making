@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="960"
+   height="300"
+   viewBox="0 0 960 300"
+   version="1.1"
+   id="svg115"
+   sodipodi:docname="dqn-arch.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview117"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.3479167"
+     inkscape:cx="467.75888"
+     inkscape:cy="149.86089"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg115" />
+  <defs
+     id="defs7">
+    <marker
+       id="arrow"
+       markerWidth="10"
+       markerHeight="10"
+       refX="8"
+       refY="5"
+       orient="auto"
+       markerUnits="strokeWidth">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#0c2340"
+         id="path2" />
+    </marker>
+    <style
+       id="style5">
+      .box { fill: #eef9fc; stroke: #00b9e0; stroke-width: 2; }
+      .dark { fill: #f7f7f7; stroke: #0c2340; stroke-width: 2; }
+      .accent { fill: #fff4d6; stroke: #f2a900; stroke-width: 2; }
+      .label { font-family: &quot;DejaVu Sans&quot;, Arial, sans-serif; font-size: 19px; fill: #0c2340; }
+      .small { font-family: &quot;DejaVu Sans&quot;, Arial, sans-serif; font-size: 15px; fill: #0c2340; }
+      .muted { font-family: &quot;DejaVu Sans&quot;, Arial, sans-serif; font-size: 14px; fill: #4a4a4a; }
+      .line { stroke: #0c2340; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .neuron { fill: #ffffff; stroke: #0c2340; stroke-width: 1.5; }
+      .link { stroke: #9aa7b4; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+  <text
+     class="muted"
+     x="120"
+     y="190"
+     text-anchor="middle"
+     id="text17" />
+  <!-- schematic MLP -->
+  <g
+     id="g750"
+     transform="translate(67.5,-18.5)">
+    <rect
+       class="box"
+       x="20"
+       y="80"
+       width="200"
+       height="130"
+       rx="16"
+       id="rect9" />
+    <text
+       class="label"
+       x="118"
+       y="132"
+       text-anchor="middle"
+       id="text11">State encoding</text>
+    <text
+       class="small"
+       x="120"
+       y="156"
+       text-anchor="middle"
+       id="text15">with X binary variables</text>
+    <line
+       class="line"
+       x1="220"
+       y1="145"
+       x2="270"
+       y2="145"
+       id="line19" />
+    <rect
+       class="dark"
+       x="270"
+       y="55"
+       width="300"
+       height="180"
+       rx="16"
+       id="rect21" />
+    <text
+       class="label"
+       x="420"
+       y="84"
+       text-anchor="middle"
+       id="text23">Q-network Qθ(s, ·)</text>
+    <text
+       class="muted"
+       x="420"
+       y="106"
+       text-anchor="middle"
+       id="text25">several hidden layers</text>
+    <g
+       id="g55">
+      <line
+         class="link"
+         x1="315"
+         y1="125"
+         x2="380"
+         y2="125"
+         id="line27" />
+      <line
+         class="link"
+         x1="315"
+         y1="145"
+         x2="380"
+         y2="125"
+         id="line29" />
+      <line
+         class="link"
+         x1="315"
+         y1="165"
+         x2="380"
+         y2="145"
+         id="line31" />
+      <line
+         class="link"
+         x1="315"
+         y1="185"
+         x2="380"
+         y2="165"
+         id="line33" />
+      <line
+         class="link"
+         x1="315"
+         y1="205"
+         x2="380"
+         y2="185"
+         id="line35" />
+      <line
+         class="link"
+         x1="380"
+         y1="125"
+         x2="445"
+         y2="135"
+         id="line37" />
+      <line
+         class="link"
+         x1="380"
+         y1="145"
+         x2="445"
+         y2="135"
+         id="line39" />
+      <line
+         class="link"
+         x1="380"
+         y1="165"
+         x2="445"
+         y2="155"
+         id="line41" />
+      <line
+         class="link"
+         x1="380"
+         y1="185"
+         x2="445"
+         y2="175"
+         id="line43" />
+      <line
+         class="link"
+         x1="380"
+         y1="205"
+         x2="445"
+         y2="195"
+         id="line45" />
+      <line
+         class="link"
+         x1="445"
+         y1="135"
+         x2="510"
+         y2="150"
+         id="line47" />
+      <line
+         class="link"
+         x1="445"
+         y1="155"
+         x2="510"
+         y2="165"
+         id="line49" />
+      <line
+         class="link"
+         x1="445"
+         y1="175"
+         x2="510"
+         y2="180"
+         id="line51" />
+      <line
+         class="link"
+         x1="445"
+         y1="195"
+         x2="510"
+         y2="195"
+         id="line53" />
+    </g>
+    <g
+       id="g93">
+      <circle
+         class="neuron"
+         cx="310"
+         cy="125"
+         r="8"
+         id="circle57" />
+      <circle
+         class="neuron"
+         cx="310"
+         cy="145"
+         r="8"
+         id="circle59" />
+      <circle
+         class="neuron"
+         cx="310"
+         cy="165"
+         r="8"
+         id="circle61" />
+      <circle
+         class="neuron"
+         cx="310"
+         cy="185"
+         r="8"
+         id="circle63" />
+      <circle
+         class="neuron"
+         cx="310"
+         cy="205"
+         r="8"
+         id="circle65" />
+      <circle
+         class="neuron"
+         cx="375"
+         cy="125"
+         r="8"
+         id="circle67" />
+      <circle
+         class="neuron"
+         cx="375"
+         cy="145"
+         r="8"
+         id="circle69" />
+      <circle
+         class="neuron"
+         cx="375"
+         cy="165"
+         r="8"
+         id="circle71" />
+      <circle
+         class="neuron"
+         cx="375"
+         cy="185"
+         r="8"
+         id="circle73" />
+      <circle
+         class="neuron"
+         cx="375"
+         cy="205"
+         r="8"
+         id="circle75" />
+      <circle
+         class="neuron"
+         cx="440"
+         cy="135"
+         r="8"
+         id="circle77" />
+      <circle
+         class="neuron"
+         cx="440"
+         cy="155"
+         r="8"
+         id="circle79" />
+      <circle
+         class="neuron"
+         cx="440"
+         cy="175"
+         r="8"
+         id="circle81" />
+      <circle
+         class="neuron"
+         cx="440"
+         cy="195"
+         r="8"
+         id="circle83" />
+      <circle
+         class="neuron"
+         cx="505"
+         cy="150"
+         r="8"
+         id="circle85" />
+      <circle
+         class="neuron"
+         cx="505"
+         cy="165"
+         r="8"
+         id="circle87" />
+      <circle
+         class="neuron"
+         cx="505"
+         cy="180"
+         r="8"
+         id="circle89" />
+      <circle
+         class="neuron"
+         cx="505"
+         cy="195"
+         r="8"
+         id="circle91" />
+    </g>
+    <line
+       class="line"
+       x1="570"
+       y1="145"
+       x2="625"
+       y2="145"
+       id="line95" />
+    <rect
+       class="accent"
+       x="625"
+       y="85"
+       width="180"
+       height="120"
+       rx="16"
+       id="rect97" />
+    <text
+       class="label"
+       x="715"
+       y="118"
+       text-anchor="middle"
+       id="text99">Q-values</text>
+    <text
+       class="small"
+       x="715"
+       y="146"
+       text-anchor="middle"
+       id="text101">Q(s,a1) … Q(s,aN)</text>
+    <text
+       class="small"
+       x="715"
+       y="170"
+       text-anchor="middle"
+       id="text103">N outputs</text>
+    <text
+       class="muted"
+       x="715"
+       y="192"
+       text-anchor="middle"
+       id="text105">one per action</text>
+    <rect
+       class="box"
+       x="625"
+       y="230"
+       width="180"
+       height="52"
+       rx="14"
+       id="rect107" />
+    <text
+       class="small"
+       x="715"
+       y="252"
+       text-anchor="middle"
+       id="text109">mask illegal actions</text>
+    <text
+       class="small"
+       x="715"
+       y="272"
+       text-anchor="middle"
+       id="text111">then argmax → action</text>
+    <line
+       class="line"
+       x1="715"
+       y1="205"
+       x2="715"
+       y2="230"
+       id="line113" />
+  </g>
+</svg>

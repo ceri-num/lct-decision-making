@@ -23,27 +23,27 @@ backgroundImage: url('../style/bg-imt.svg')
 
 ![bg](../style/bg-toc-imt-ne.svg)
 
-- **Au début était le LLM**
+- **In the Beginning Was the LLM**
 - **Agentic AI**
-- **Boucle de raisonnement**
+- **Reasoning Loop**
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au cœur des LLMs - les réseaux de neurones.
+## At the Heart of LLMs - Neural Networks
 
-### Le perceptron:
+### The Perceptron:
 
 <div class="line">
 <div class="one2">
 
 
-$$\mathit{si:}  \quad \left( p_1 \cdot x + p_2 \cdot y > b \right)$$
+$$\mathit{if:}  \quad \left( p_1 \cdot x + p_2 \cdot y > b \right)$$
 
-Les paramètres:
+Parameters:
 
-- les poids: $p_1, p_2$ 
-- un seuil: $b$
+- weights: $p_1, p_2$ 
+- a threshold: $b$
 
 </div>
 <div class="one2">
@@ -53,15 +53,15 @@ Les paramètres:
 </div>
 </div>
 
-> Le grand problème des data-sciences: Classifier
+> The great data-science problem: classification
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au cœur des LLMs - les réseaux de neurones.
+## At the Heart of LLMs - Neural Networks
 
 
-### Le perceptron:
+### The Perceptron:
 
 <div class="line">
 <div class="one2">
@@ -76,35 +76,35 @@ Les paramètres:
 </div>
 </div>
 
-> 1 neurone : min. 2 poids et un hyperparamètre: la fonction d'activation
+> 1 neuron: at least 2 weights and one hyperparameter: the activation function
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au cœur des LLMs - les réseaux de neurones.
+## At the Heart of LLMs - Neural Networks
 
 <br />
 
-### Un réseaux de neurones
+### A Neural Network
 
 ![width:500](../figs/neural-net.svg)
 
 
 
-**La Qualité de la prédiction Dépend:** 
+**The Quality of the Prediction Depends on:** 
 
 <div class="line">
 <div class="one2">
 
-- Données d'entraînement
-- Taille
+- Training data
+- Size
 
 </div>
 <div class="one2">
 
-- Structuration en couche
-- Algorithme de propagation
+- Layer structure
+- Propagation algorithm
 
 </div>
 </div>
@@ -112,63 +112,63 @@ Les paramètres:
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au cœur des LLMs - les réseaux de neurones.
+## At the Heart of LLMs - Neural Networks
 
 
-### À l'exécution (inférences):
+### At Runtime (Inference):
 
-**Le nombre de neurones conditionnent :**
+**The number of neurons determines:**
 
-- le nombre de poids (taille)
-- le nombre de calculs (min. 1 op. par neurone)
+- the number of weights (size)
+- the number of computations (at least 1 op. per neuron)
 
 <br />
 
-**La structuration du problème permet l'usage de carte graphique :** 
+**Structuring the problem enables GPU usage:**
 
-- Parallélisation des calculs par couche
-- Calculs sur valeurs à virgule flottante
+- Parallelization of computations per layer
+- Floating-point computations
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au cœur des LLMs - les réseaux de neurones.
+## At the Heart of LLMs - Neural Networks
 
-### L'objectif:
-
-<br />
-
-**Mettre en place un mécanisme d'attention : Transformer**
-
-_i.e:_ Pouvoir intégrer des contextes énormes.
+### The Objective:
 
 <br />
 
-**Prédire le prochain "morceau" de phrase :** _token_
+**Implement an attention mechanism: Transformer**
 
-"il <em>|</em>dit <em>|</em>non <em>|</em> av<em>|</em>ec <em>|</em>la <em>|</em>tê<em>|</em>te <em>|</em>mais <em>|</em>il <em>|</em>dit <em>|</em>oui <em>|</em>av<em>|</em>ec <em>|</em>le <em>|</em>?.."
+_i.e.:_ Being able to integrate huge contexts.
 
 <br />
 
-**Itérer autant de fois que nécessaire.**
+**Predict the next "piece" of a sentence:** _token_
+
+"he <em>|</em>said <em>|</em>no <em>|</em>with <em>|</em>the <em>|</em>head <em>|</em>but <em>|</em>he <em>|</em>said <em>|</em>yes <em>|</em>with <em>|</em>the <em>|</em>?.."
+
+<br />
+
+**Iterate as many times as necessary.**
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au cœur des LLMs - les réseaux de neurones.
+## At the Heart of LLMs - Neural Networks
 
 <div class="line">
 <div class="one2">
 
-### Chat GPT-3 (nov. 2022):
+### ChatGPT-3 (Nov. 2022):
 
-- **Objectif:** (re)produire du texte
-- _175 milliards_ de paramètres
-(avec une augmentation itérative)
-- _Les données:_ le web (80%), des livres (16%) et Wikipédia (3%)
-- **Résultat:** une réponse par association de mots (le + disant)
-bien construite
+- **Objective:** (re)produce text
+- _175 billion_ parameters
+(with iterative growth)
+- _The data:_ the web (80%), books (16%), and Wikipedia (3%)
+- **Result:** a well-formed answer based on word association
+(the most likely one)
 
 </div>
 <div class="one2">
@@ -182,75 +182,75 @@ bien construite
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Galaxie Open-Source des LLMs
+## Open-Source LLM Galaxy
 
-### Open-Source Software and Open-Weight Model.
+### Open-Source Software and Open-Weight Models.
 
-- **Soft:** Ollama - OpenCode - OpenClaw - Hermes ...
+- **Software:** Ollama - OpenCode - OpenClaw - Hermes ...
 - **Models:**
     - google `gemma` - meta `llama`
-    - chinois : `deepseek`, `qwen`
-    - huggingface : hub de l'open source et open model.
+    - Chinese: `deepseek`, `qwen`
+    - huggingface: hub for open source and open models.
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Galaxie Open-Source des LLMs - Ollama
+## Open-Source LLM Galaxy - Ollama
 
-- Un manager de LLM et de harnais (dans le terminale)
-- Un API python.
+- An LLM and harness manager (in the terminal)
+- A Python API.
 
 <br />
 
 
-Commande     |       Usage  
+Command     |       Usage  
 -------------|-------------------------
-ollama run <model>  | Lance un model en mode chat (le charge au besoin).
-ollama ls           | Liste les modèles sur la machine.
-ollama ps           | Liste les modèle en cours d'exécution.
-stop / rm / ...     | Décharge, Supprime un  model et plus encore
+ollama run <model>  | Run a model in chat mode (loads it if needed).
+ollama ls           | List the models on the machine.
+ollama ps           | List the running models.
+stop / rm / ...     | Unload, delete a model, and more
 
 ---
 <!-- --------------------------------------------------------------- -->
 
 ![bg](../style/bg-toc-imt-ne.svg)
 
-- Au début était le LLM
+- In the Beginning Was the LLM
 - **Agentic AI**
-- Boucle de raisonnement
+- Reasoning Loop
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI - ou - Les LLMs qui agissent
+## Agentic AI - or - LLMs That Act
 
-### Notion d'Agent vs IA Agentique
+### Agent vs. Agentic AI
 
 - An **AI agent** is an artificial intelligence program that can make decisions, pursue goals, and take actions independent of humans (Wikipedia, 2026).
-- L'**IA agentique** réfère davantage à un programme basée sur les LLM et capable d'agir sur le systéme.
+- **Agentic AI** refers more specifically to an LLM-based program capable of acting on the system.
 
-### Concrétement l'IA agentique
+### Concretely, Agentic AI
 
-Écris dans des fichiers - exécute des commandes dans un terminal
+Writes to files - runs commands in a terminal
 
 <br />
 
-> Et le terminal ouvre la porte à toute les fenêtres...
+> And the terminal opens the door to every window...
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI avec Ollama
+## Agentic AI with Ollama
 
-### Connecter un LLM
+### Connect an LLM
 
 ```python
 import ollama
 
 gen= ollama.generate(
     model='cloud-medium',
-    prompt="Qui a écri le Cancre ?"
+    prompt="Who wrote Le Cancre?"
 )
 
 print(gen.response)
@@ -259,114 +259,114 @@ print(gen.response)
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI avec Ollama
+## Agentic AI with Ollama
 
 ### Prompt engineering
 
-- Générer une réponses adéquate
-- Dans un format attendu, facilitant l'extraction d'information.
+- Generate an appropriate answer
+- In an expected format, making information extraction easier.
 
 <br />
 <br />
 
-**Exemple :** Trouver une commande effective à exécuter.
+**Example:** Find an effective command to execute.
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI avec Ollama
+## Agentic AI with Ollama
 
 <br />
 
-### Prompt engineering - Le contexte
+### Prompt Engineering - Context
 
-- _prompt_: Le prompt, inclut les éléments utiles pour répondre à une requête.
-- _system_: Instructions permettant de donner un cadre aux réponses produites : type de réponses attendues, rôle etc. (i.e. des constantes pour plusieurs prompts).
+- _prompt_: the prompt includes the elements needed to answer a request.
+- _system_: instructions that frame the generated answers: expected answer type, role, etc. (i.e., constants shared across several prompts).
 
-**Dans le code :**
+**In code:**
 
 ```python 
 gen= ollama.generate(
     model= 'gemma4:cloud',
-    system= "Dialogue entre expert systéme, réponses courtes.",
+    system= "Dialogue between a systems expert, short answers.",
     prompt= request
 )
 ```
 
-**En environnement run:** `/show system`, `/set system`, 
+**In the run environment:** `/show system`, `/set system`, 
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI avec Ollama
+## Agentic AI with Ollama
 
-### Prompt engineering - Des paramètres aux modèles
+### Prompt Engineering - From Parameters to Models
 
-- **Jouer avec le hasard lié à la génération:**
-    - _temperature_: Créativité entre 0 et 1
-    - _top_p_: borne sur les probabilités des tokens gardés
-    - _top_k_: nombre de token gardé dans le choix aléatoire
-- Contrôler la taille des requêtes / réponse
-    - _num_ctx_: Taille de la fenêtre (input + output tokens).
-    - _num_predict_: nombre max. de tokens générés.
+- **Tune the randomness of generation:**
+    - _temperature_: creativity between 0 and 1
+    - _top_p_: bound on the probabilities of kept tokens
+    - _top_k_: number of tokens kept in the random choice
+- Control the size of requests / responses
+    - _num_ctx_: window size (input + output tokens).
+    - _num_predict_: maximum number of generated tokens.
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI avec Ollama
+## Agentic AI with Ollama
 
-### Interpréter la réponse.
+### Interpret the Answer.
 
-**La difficulté :** <br />Extraitre l'information dans la réponses (i.e. la commande à exécuter).
+**The difficulty:** <br />Extracting the information from the response (i.e., the command to execute).
 
-1. Utiliser le prompt pour circonscrire la réponse au strict minimun.
-2. Parser. 
+1. Use the prompt to constrain the answer to the strict minimum.
+2. Parse it. 
 
-**En Python :**
+**In Python:**
 
-- Opération sur les strings: `find`, `split`, ...
-- Au dela: les expressions régulières basées sur des patterns
+- String operations: `find`, `split`, ...
+- Beyond that: pattern-based regular expressions
 
 ```python
-# Chercher un nombre entier ou décimal (avec . ou ,)
-match = re.search(r'-?\d+(?:[.,]\d+)?', texte)
+# Search for an integer or decimal number (with . or ,)
+match = re.search(r'-?\d+(?:[.,]\d+)?', text)
 ```
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Agentic AI - harnais
+## Agentic AI - Harness
 
 <br />
 
-**Élément de vocabulaire :**
+**Vocabulary:**
 
 - An **agent harness**, also known as **agent scaffolding**, is the software infrastructure surrounding a large language model (LLM) that enables it to operate as an **AI agent**.
 
 <br />
 
-**Agentic AI - c'est aussi**
+**Agentic AI also includes**
 
-- Infrastructure réseaux (interconnecter un LLM, son harnais, potentiellement des outils...)
-- Couche protocolaire d'interconnections :
-    * **RAG** base de connaissance ; **skill** modules d'harnais ; **MCP** / **A2A** protocoles de description et d'interconnection d'agent
+- Network infrastructure (connecting an LLM, its harness, potentially tools...)
+- Protocol layer for interconnections:
+    * **RAG** knowledge base; **skill** harness modules; **MCP** / **A2A** protocols for describing and interconnecting agents
 
 ---
 <!-- --------------------------------------------------------------- -->
 
 ![bg](../style/bg-toc-imt-ne.svg)
 
-- Au début était le LLM
+- In the Beginning Was the LLM
 - Agentic AI
-- **Boucle de raisonnement**
+- **Reasoning Loop**
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Boucle de raisonnement - Limites des LLMs
+## Reasoning Loop - Limits of LLMs
 
 <br />
 
@@ -379,13 +379,13 @@ match = re.search(r'-?\d+(?:[.,]\d+)?', texte)
 <br />
 <br />
 
-> **La force:** A massive amounts of text data :
-> $\rightarrow$ un contexte potentiellement énorme
+> **The strength:** a massive amount of text data:
+> $\rightarrow$ a potentially huge context
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Boucle de raisonnement - chain-of-thought
+## Reasoning Loop - Chain-of-Thought
 
 
 <br />
@@ -401,47 +401,47 @@ match = re.search(r'-?\d+(?:[.,]\d+)?', texte)
 <br />
 <br />
 
-> **Comprendre:** Chercher à enrichir le contexte d'élément factuel<br />avant de générer la réponse à proprement parler.
+> **Understanding:** seek to enrich the context with factual elements<br />before actually generating the answer.
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Boucle de raisonnement - Simuler un processus de raisonnement
+## Reasoning Loop - Simulating a Reasoning Process
 
-**Article fondateur:** Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., & Zhou, D. _Chain-of-thought prompting elicits reasoning in large language models._ Advances in Neural Information Processing Systems<br /> (NeurIPS 2022)
+**Founding article:** Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., & Zhou, D. _Chain-of-thought prompting elicits reasoning in large language models._ Advances in Neural Information Processing Systems<br /> (NeurIPS 2022)
 
 <br />
 <br />
 
-- Enrichir le prompt de raisonnement étape par étape <br /> *$\rightarrow$* Améliore la réponse générée
+- Enrich the prompt with step-by-step reasoning <br /> *$\rightarrow$* improves the generated answer
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Boucle de raisonnement - Solution basique
+## Reasoning Loop - Basic Solution
 
-_INPUT:_ une requête - un connecteur sur un LLM
+_INPUT:_ a request - a connector to an LLM
 
-1. Demander au LLM de lister les étape pour résoudre la requête<br />(en précisant bien de ne pas y répondre directement).
-2. Pour chaque étape de la liste : 
-    - demander au LLM de travailler dessus
-    - enrichir le contexte du résultat
-3. demander au LLM de concaténer une réponse
+1. Ask the LLM to list the steps to solve the request<br />(making clear that it must not answer it directly).
+2. For each step in the list: 
+    - ask the LLM to work on it
+    - enrich the context with the result
+3. ask the LLM to concatenate an answer
 
-_OUTPUT:_ la réponce
+_OUTPUT:_ the response
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Boucle de raisonnement - Pour l'exécuteur de commande
+## Reasoning Loop - For the Command Executor
 
-_INPUT:_ une requête - un connecteur sur un LLM
+_INPUT:_ a request - a connector to an LLM
 
-1. Demander au LLM de lister les commandes possible répondant à la requête.
-2. Demander au LLM de sélectionner la commande la  plus pertinente relative à la requête
-3. Éxécuter la commande.
+1. Ask the LLM to list the possible commands that answer the request.
+2. Ask the LLM to select the most relevant command for the request
+3. Execute the command.
 
-_OUTPUT:_ néan
+_OUTPUT:_ none
 
 
 ---
@@ -452,14 +452,10 @@ _OUTPUT:_ néan
 
 ![bg](../style/bg-toc-imt-ne.svg)
 
-- **Au début était le LLM**
+- **In the Beginning Was the LLM**
 - **Agentic AI**
-- **Boucle de raisonnement**
+- **Reasoning Loop**
 
 <br />
 
-> Exercice: appliquer au 421
-
-
-
-
+> Exercise: apply it to 421

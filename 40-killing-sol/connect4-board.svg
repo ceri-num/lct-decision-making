@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="430" viewBox="0 0 500 430">
+  <defs>
+    <style>
+      .board { fill: #0c2340; }
+      .hole { fill: #e8f8fc; stroke: #9fb3c8; stroke-width: 1.5; }
+      .disc { stroke-width: 2; }
+      .shine { fill: #ffffff; opacity: 0.28; }
+      .label { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0c2340; }
+    </style>
+  </defs>
+  <rect x="34" y="38" width="440" height="360" rx="28" fill="#000000" opacity="0.12"/>
+  <rect class="board" x="30" y="30" width="440" height="360" rx="28"/>
+  <rect x="30" y="30" width="440" height="360" rx="28" fill="none" stroke="#00b9e0" stroke-width="4" opacity="0.85"/>
+  <circle class="hole" cx="94.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="94.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="94.0" cy="184.0" r="19"/>
+  <circle class="hole" cx="94.0" cy="236.0" r="19"/>
+  <circle class="disc" cx="94.0" cy="236.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="88.0" cy="230.0" r="5"/>
+  <circle class="hole" cx="94.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="94.0" cy="288.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="88.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="94.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="94.0" cy="340.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="88.0" cy="334.0" r="5"/>
+  <circle class="hole" cx="146.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="146.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="146.0" cy="184.0" r="19"/>
+  <circle class="hole" cx="146.0" cy="236.0" r="19"/>
+  <circle class="hole" cx="146.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="146.0" cy="288.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="140.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="146.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="146.0" cy="340.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="140.0" cy="334.0" r="5"/>
+  <circle class="hole" cx="198.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="198.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="198.0" cy="184.0" r="19"/>
+  <circle class="hole" cx="198.0" cy="236.0" r="19"/>
+  <circle class="disc" cx="198.0" cy="236.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="192.0" cy="230.0" r="5"/>
+  <circle class="hole" cx="198.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="198.0" cy="288.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="192.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="198.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="198.0" cy="340.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="192.0" cy="334.0" r="5"/>
+  <circle class="hole" cx="250.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="250.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="250.0" cy="184.0" r="19"/>
+  <circle class="disc" cx="250.0" cy="184.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="244.0" cy="178.0" r="5"/>
+  <circle class="hole" cx="250.0" cy="236.0" r="19"/>
+  <circle class="disc" cx="250.0" cy="236.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="244.0" cy="230.0" r="5"/>
+  <circle class="hole" cx="250.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="250.0" cy="288.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="244.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="250.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="250.0" cy="340.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="244.0" cy="334.0" r="5"/>
+  <circle class="hole" cx="302.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="302.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="302.0" cy="184.0" r="19"/>
+  <circle class="disc" cx="302.0" cy="184.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="296.0" cy="178.0" r="5"/>
+  <circle class="hole" cx="302.0" cy="236.0" r="19"/>
+  <circle class="disc" cx="302.0" cy="236.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="296.0" cy="230.0" r="5"/>
+  <circle class="hole" cx="302.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="302.0" cy="288.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="296.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="302.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="302.0" cy="340.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="296.0" cy="334.0" r="5"/>
+  <circle class="hole" cx="354.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="354.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="354.0" cy="184.0" r="19"/>
+  <circle class="hole" cx="354.0" cy="236.0" r="19"/>
+  <circle class="hole" cx="354.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="354.0" cy="288.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="348.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="354.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="354.0" cy="340.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="348.0" cy="334.0" r="5"/>
+  <circle class="hole" cx="406.0" cy="80.0" r="19"/>
+  <circle class="hole" cx="406.0" cy="132.0" r="19"/>
+  <circle class="hole" cx="406.0" cy="184.0" r="19"/>
+  <circle class="hole" cx="406.0" cy="236.0" r="19"/>
+  <circle class="hole" cx="406.0" cy="288.0" r="19"/>
+  <circle class="disc" cx="406.0" cy="288.0" r="19" fill="#f2a900" stroke="#b57a00"/>
+  <circle class="shine" cx="400.0" cy="282.0" r="5"/>
+  <circle class="hole" cx="406.0" cy="340.0" r="19"/>
+  <circle class="disc" cx="406.0" cy="340.0" r="19" fill="#00b9e0" stroke="#007f9b"/>
+  <circle class="shine" cx="400.0" cy="334.0" r="5"/>
+  <circle cx="135" cy="414" r="9" fill="#f2a900" stroke="#b57a00" stroke-width="2"/>
+  <text class="label" x="150" y="420">Player 1</text>
+  <circle cx="295" cy="414" r="9" fill="#00b9e0" stroke="#007f9b" stroke-width="2"/>
+  <text class="label" x="310" y="420">Player 2</text>
+</svg>

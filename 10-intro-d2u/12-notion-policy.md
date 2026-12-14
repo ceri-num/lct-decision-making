@@ -96,8 +96,8 @@ $T(s^t,\ a,\ s^{t+1})$ return the probability to reach $s^{t+1}$ by doing $a$ fr
 
 $$T(s^t,\ a,\ s^{t+1}) = P(s^{t+1} | s^t,  a)$$
 
-<!-- Hypothesis of Markov: l'évolution ne dépend pas de l'historique
-_ou_ l'état contient l'ensemble des informations nécessaires.-->
+<!-- Markov hypothesis: the evolution does not depend on history
+_or_ the state contains all the necessary information. -->
 
 ---
 <!-- --------------------------------------------------------------- -->

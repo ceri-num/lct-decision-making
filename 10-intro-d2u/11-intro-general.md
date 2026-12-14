@@ -42,7 +42,7 @@ backgroundImage: url('../style/bg-imt.svg')
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Au commencement... - Les années 40
+## In the Beginning... - The 1940s
 
 ### Alan Turing (1912 - 1954)
 
@@ -50,7 +50,7 @@ backgroundImage: url('../style/bg-imt.svg')
 to the Entscheidungsproblem (14k citation)
   - _The Universal Machine_ $\rightarrow$ _The Turing Machine_.
 - **1950 -**  Computing Machinery and Intelligence
-  - Le test de Turing (21k citation)
+  - The Turing test (21k citations)
 
 <br />
 
@@ -58,30 +58,30 @@ to the Entscheidungsproblem (14k citation)
 
 ---
 
-## Les années 60 - IA théorique et âge d'or de l'informatique
+## The 1960s - Theoretical AI and the Golden Age of Computing
 
 ### Richard E. Bellman (1920 - 1984)
 
 - **1957 -** A Markovian Decision Process
-  - Mathématique appliqué
+  - Applied mathematics
 
 ### Edsger W. Dijkstra (1922 - 2002)
 
-#### **« La science informatique n’est pas plus la science des ordinateurs <br /> que l’astronomie n’est celle des télescopes »**
+#### **"Computer science is no more about computers <br /> than astronomy is about telescopes"**
 
 - **1959 -** A note on two problems in connexion with graphs
-    - Algorithme de Dijkstra
+    - Dijkstra's algorithm
 
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## Les années 80 - L'âge d'or de l'ordinateur
+## The 1980s - The Golden Age of the Computer
 
 <div class="line">
 <div class="one2">
 
-### 1982: Le Comodore 64
+### 1982: The Commodore 64
 
 (La Revue Dessinée Vol.5)
 
@@ -92,32 +92,32 @@ to the Entscheidungsproblem (14k citation)
 
 </div>
 
-> L'IA trouve un support pour exécuter ces théories.
+> AI finds a platform to execute these theories.
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## L'IA moderne - sur le devant de la scène
+## Modern AI - In the Spotlight
 
-### Une triple conjoncture:
+### A triple conjunction:
 
-- Une théorie et des algorithmes matures
-- Des clusters de calculs démocratisés
-- Des données brutes à profusion
+- Mature theory and algorithms
+- Democratized computing clusters
+- An abundance of raw data
 
 <br />
 
-> L'avènement du Deep-Learning.
+> The rise of Deep Learning.
 
 ---
 <!-- --------------------------------------------------------------- -->
 
-## L'IA moderne - quelques dates
+## Modern AI - Key Dates
 
-- **1998 -** LeNet - un réseau neuronal convolutif (1989-1998)
+- **1998 -** LeNet - a convolutional neural network (1989-1998)
     - "Gradient-based learning applied to document recognition"
-    _Y. LeCun_, _L. Bottou_, _Y. Bengio_ et _P. Haffner_ 
-- *Nov. 2007*, Carnegie-Mellon win the Darpa Urban Challenge ($2M\$$)
+    _Y. LeCun_, _L. Bottou_, _Y. Bengio_ and _P. Haffner_ 
+- *Nov. 2007*, Carnegie-Mellon wins the Darpa Urban Challenge ($2M\$$)
 
 ![](../figs/boss.svg)
 
@@ -126,17 +126,17 @@ to the Entscheidungsproblem (14k citation)
 ---
 <!-- --------------------------------------------------------------- -->
 
-## L'IA moderne - quelques dates (suite)
+## Modern AI - Key Dates (continued)
 
-- **Oct. 2015 -** Victory of d'**AlphaGo** over professional player
+- **Oct. 2015 -** Victory of **AlphaGo** over a professional player
 
 ![](../figs/goban.svg)
 
 - **2017 -** "Attention is all you need"
 _A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones,_
 _A.N. Gomez, Ł. Kaiser, I. Polosukhin_ (92k citations)
-  - Solution pour l'IA générative.
-- **nov. 2022**, Lancement de ChatGPT
+  - A solution for generative AI.
+- **Nov. 2022**, Launch of ChatGPT
 
 ---
 <!-- --------------------------------------------------------------- -->
@@ -213,7 +213,7 @@ cf. _"BullShit Jobs"_ - David Graeber (2019)
 
 or _"The joy to be cause"_ - Karl Groos (1901)
 
-<!-- Pour approfondir: : broucek francis « the sense of self » 1977 - Klein G. S. « the vital pleasures » 1976.-->
+<!-- Further reading: Broucek Francis, "The Sense of Self" 1977 - Klein G. S., "The Vital Pleasures" 1976. -->
 
 
 ---
