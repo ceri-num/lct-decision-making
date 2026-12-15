@@ -19,7 +19,6 @@ class FirstBot :
         pass
 
 class QBot :
-
     def __init__(self):
         self._epsilon= 0.1
         self._alpha= 0.1 # learning rate, speed that an incoming experience erases the oldest.
@@ -35,19 +34,6 @@ class QBot :
                 bestvalue= self._qvalues[state][a]
         return bestaction
 
-    def encodeState(self, h, dices):
-        if h == 0 :
-            return 'end'
-        if dices[2] == 1 :
-            if dices[1] == 2 :
-                    if dices[0] == 4 :
-                        return "4-2-1"
-                    return "X-2-1"
-            if dices[1] == 1 :
-                    return "X-1-1"
-            return "X-X-1"
-        return "X-X-X"
-    
     def updateQvalues(self, previous_state, action, current_state, reward):
         if current_state not in self._qvalues.keys() :
             self._qvalues[current_state]= {
@@ -65,14 +51,15 @@ class QBot :
         self._action= "roll-roll-roll"
         self._score= 0
 
+    def encodeState(self, h, dices):
+        return f"{h}|{dices[0]}-{dices[1]}-{dices[2]}"
+    
     def perceive(self, gameState):
         self._horizon= gameState.child(1).digit(1)
         self._dices= gameState.child(2).digits()
         newScore= gameState.child(2).value(1)
         # Learn:
-        #newState= f"{self._horizon}|{self._dices[0]}-{self._dices[1]}-{self._dices[2]}"
         newState= self.encodeState(self._horizon, self._dices)
-
         self.updateQvalues(
             self._state, self._action,
             newState, newScore-self._score
@@ -92,3 +79,18 @@ class QBot :
 
     def sleep(self, result):
         pass
+
+
+class DTBot(QBot):
+    def encodeState(self, h, dices):
+        if h == 0 :
+            return 'end'
+        if dices[2] == 1 :
+            if dices[1] == 2 :
+                    if dices[0] == 4 :
+                        return "4-2-1"
+                    return "X-2-1"
+            if dices[1] == 1 :
+                    return "X-1-1"
+            return "X-X-1"
+        return "X-X-X"

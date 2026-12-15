@@ -1,13 +1,13 @@
 from hackagames.py421 import GameMaster
-from py421bot import FirstBot, QBot
+from py421bot import FirstBot, QBot, DTBot
 
 # Instanciate Game-Master (handling the game and the players) and a bot player
 gameMaster= GameMaster("Solo")
-bot= QBot()
-botName= "DT-1"
+bot= DTBot()
+botName= str(bot.__class__)
 
 # Start 1000 games with your bot:
-results= gameMaster.launchLocal( [bot], 10000 )
+results= gameMaster.launchLocal( [bot], 50000 )
 
 # And analyze the result:
 botResults= results[0]
