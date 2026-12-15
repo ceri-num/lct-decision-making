@@ -35,6 +35,19 @@ class QBot :
                 bestvalue= self._qvalues[state][a]
         return bestaction
 
+    def encodeState(self, h, dices):
+        if h == 0 :
+            return 'end'
+        if dices[2] == 1 :
+            if dices[1] == 2 :
+                    if dices[0] == 4 :
+                        return "4-2-1"
+                    return "X-2-1"
+            if dices[1] == 1 :
+                    return "X-1-1"
+            return "X-X-1"
+        return "X-X-X"
+    
     def updateQvalues(self, previous_state, action, current_state, reward):
         if current_state not in self._qvalues.keys() :
             self._qvalues[current_state]= {
@@ -57,7 +70,9 @@ class QBot :
         self._dices= gameState.child(2).digits()
         newScore= gameState.child(2).value(1)
         # Learn:
-        newState= f"{self._horizon}|{self._dices[0]}-{self._dices[1]}-{self._dices[2]}"
+        #newState= f"{self._horizon}|{self._dices[0]}-{self._dices[1]}-{self._dices[2]}"
+        newState= self.encodeState(self._horizon, self._dices)
+
         self.updateQvalues(
             self._state, self._action,
             newState, newScore-self._score

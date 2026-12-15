@@ -4,10 +4,10 @@ from py421bot import FirstBot, QBot
 # Instanciate Game-Master (handling the game and the players) and a bot player
 gameMaster= GameMaster("Solo")
 bot= QBot()
-botName= "QRL"
+botName= "DT-1"
 
 # Start 1000 games with your bot:
-results= gameMaster.launchLocal( [bot], 5000 )
+results= gameMaster.launchLocal( [bot], 10000 )
 
 # And analyze the result:
 botResults= results[0]
