@@ -3,7 +3,7 @@ from py421bot import FirstBot, QBot, DTBot
 
 # Instanciate Game-Master (handling the game and the players) and a bot player
 gameMaster= GameMaster("Solo")
-bot= DTBot()
+bot= QBot()
 botName= str(bot.__class__)
 
 # Start 1000 games with your bot:
